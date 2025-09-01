@@ -1,0 +1,25 @@
+[
+    {
+        "title" : "news title one",
+        "description" : "description for title one"
+        
+    },
+    {
+        "title" : "news title two",
+        "description" : "description for title two"
+        
+    },
+    {
+        "title" : "news title three",
+        "description" : "description for title three"
+    },
+    {
+        "title" : "news title four",
+        "description" : "description for title four"
+        
+    },
+    {
+        "title" : "news title five",
+        "description" : "description for title five"
+    }    
+]
